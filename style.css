@@ -1,0 +1,16 @@
+html, body {
+    margin: 0;
+}
+
+.main-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(44, 43, 43);
+    width: 100vw;
+    height: 100vh;
+}
+
+.header {
+    color: rgb(70, 175, 240);
+}
